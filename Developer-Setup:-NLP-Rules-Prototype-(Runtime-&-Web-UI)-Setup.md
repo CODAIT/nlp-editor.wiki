@@ -6,12 +6,12 @@ Welcome to the nlp-editor wiki!
    * Install Dependencies
       * Using Node v14, run `npm install`
    * Add `Seer-Code` folder, then add `aql-processor` underneath
-      * nlp-editor/Seer-Code/aql-processor/
+      * `nlp-editor/Seer-Code/aql-processor/`
    * Run NodeJs Server
       * `node server.js`
    * Start React UI
       * `npm start`
-   * Go to 127.0.0.1:3000 on chrome browser
+   * Go to 127.0.0.1:3000 on browser
 3. Run `runtime:1.0` with volumes mapped
    * `docker run -d -v /<somewhere-on-disk>/nlp-editor/Seer-Core/aql-processor/user-data-in:/app/Seer-Core/aql-processor/user-data-in -v /<somewhere-on-disk>/nlp-editor/Seer-Core/aql-processor/run-aql-result:/app/Seer-Core/aql-processor/run-aql-result --name runtime runtime:1.0`
       * (optional) if you used a different build name from Step 1, be sure to map it correctly in run by changing `runtime:1.0` to the new name
