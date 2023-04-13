@@ -5,8 +5,8 @@ Welcome to the nlp-editor wiki!
 2. Git clone NPL Web UI: https://github.com/CODAIT/nlp-editor
    * Install Dependencies
       * Using Node v14, run `npm install`
-   * Add `Seer-Code` folder, then add `aql-processor` underneath
-      * `nlp-editor/Seer-Code/aql-processor/`
+   * Add `Seer-Core` folder, then add `aql-processor` underneath
+      * `nlp-editor/Seer-Core/aql-processor/`
    * Run NodeJs Server
       * `node server.js`
    * Start React UI
